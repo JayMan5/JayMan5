@@ -15,7 +15,7 @@
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,flask,html,css,js,sqlite,docker,nginx,linux,git,github,vscode,pycharm" alt="Core Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,flask,html,css,js,sqlite,docker,nginx" alt="Core Tech Stack" />
 </p>
 
 ### Security, AI & Biometrics
@@ -28,6 +28,17 @@
   <img src="https://img.shields.io/badge/FaceNet_%26_OpenCV-15803d?style=for-the-badge" alt="FaceNet & OpenCV" />
   <img src="https://img.shields.io/badge/Streamlit-0e1511?style=for-the-badge&logo=streamlit&logoColor=22c55e" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Gunicorn_%26_systemd-15803d?style=for-the-badge" alt="Gunicorn & systemd" />
+</p>
+
+### Tools I Use
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,linux,kali" alt="Tools I Use" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Antigravity-15803d?style=for-the-badge" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/n8n-0e1511?style=for-the-badge&logo=n8n&logoColor=22c55e" alt="n8n" />
 </p>
 
 ---
