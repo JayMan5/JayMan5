@@ -6,7 +6,7 @@
 
 ## Hey, I'm Jesse 👋
 
-**Junior Cybersecurity Specialist & Software Engineer** (BSc Cyber Security, Bingham University) building **hardened security software, APIs, and applied AI tools**. My work spans real-time Web3 threat intelligence, multimodal biometric access control, prompt-injection-resistant RAG systems, and encrypted desktop tooling—backed by Cisco Ethical Hacker certification and AI-assisted security auditing (`nmap`, TLS 1.3 inspection, and auth-bypass testing).
+**Junior Cybersecurity Specialist & Software Engineer** (BSc Cyber Security, Bingham University) building **hardened security software, APIs, and applied AI tools**. My work spans real-time Web3 threat intelligence, multimodal biometric access control, prompt-injection-resistant RAG systems, and encrypted desktop tooling—backed by Cisco Networking Academy Ethical Hacker certification and AI-assisted security auditing (`nmap`, TLS 1.3 inspection, and auth-bypass testing).
 
 🌐 **Portfolio:** [jayman5.github.io/Professional-profile](https://jayman5.github.io/Professional-profile/) · 🎥 **Project Demos:** [Google Drive](https://drive.google.com/drive/u/0/mobile/folders/17iQXSRWtW7gDoHpUIjWoQymkLcI82K-D?usp=sharing)
 
